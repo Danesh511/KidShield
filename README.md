@@ -25,13 +25,3 @@ To operate securely and reliably, KidShield requires the following permissions:
 2. **Display over other apps (Overlay):** To draw the security lock screen on top of unauthorized applications.
 3. **Foreground Service:** To keep the monitoring engine alive in the background.
 
-## 🚀 Getting Started
-
-1. Clone the repository.
-2. Open the project in **Android Studio**.
-3. Sync the project with Gradle files.
-4. Run the app on an Android device or emulator (Android API 24+).
-5. On the first launch, you will be prompted to create your 4-digit Master PIN and grant the necessary permissions.
-
----
-*Built with ❤️ for digital safety.*
